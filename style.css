@@ -1,0 +1,49 @@
+body{
+    text-align: center;
+}
+.colors{
+    display: flex;
+    justify-self: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+#head{
+    font-size: x-large;
+    font-style: bold;
+}
+.btn{
+    width: 200px;
+    height: 200px;
+    margin: 50px;
+    border-radius: 10px;
+    border: 5px solid black;
+}
+
+.pink{
+    background-color: pink;
+}
+.green{
+    background-color: green;
+}
+.orange{
+    background-color: orange;
+}
+.blue{
+    background-color: blue;
+}
+.line-one, .line-two{
+    display: flex;
+}
+.btn:hover{
+    border: 6px solid red;
+}
+
+.flash{
+    background-color: white;
+}
+.userflash{
+    background-color:aqua;
+}
+.wrong{
+    background-color: red;
+}
