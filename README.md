@@ -58,7 +58,7 @@ A fun and challenging memory game built with vanilla JavaScript, HTML, and CSS. 
 
 Feel free to fork this project and submit pull requests with improvements!
 
-
+Live Link : https://manasaprakash18.github.io/Simon-Says-Game/
 
 **Enjoy the game! 🧠✨**# SimonSaysGame
 # SimonSaysGame
